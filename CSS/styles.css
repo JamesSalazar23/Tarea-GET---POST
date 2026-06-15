@@ -1,0 +1,49 @@
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f6f8;
+}
+
+main {
+    flex: 1;
+}
+
+.navbar {
+    background-color: #1e1e1e !important;
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    color: #dfe6e9 !important;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: #b2bec3 !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffffff !important;
+}
+
+.card {
+    border-radius: 14px;
+}
+
+code {
+    background-color: #eef1f4;
+    padding: 2px 6px;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #1e1e1e !important;
+    border-top: 2px solid #636e72;
+}
